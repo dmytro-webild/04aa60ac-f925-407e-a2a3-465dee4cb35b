@@ -80,9 +80,9 @@ export default function LandingPage() {
           gridVariant="bento-grid"
           animationType="blur-reveal"
           products={[
-            { id: "modern-villa", name: "Modern Villa Estate", price: "$8,500,000", variant: "5 BR, 6 BA", imageSrc: "http://img.b2bpic.net/free-photo/outdoor-swimming-pool_74190-7301.jpg", imageAlt: "Modern luxury villa" },
-            { id: "penthouse-suite", name: "Downtown Penthouse", price: "$5,200,000", variant: "4 BR, 3.5 BA", imageSrc: "http://img.b2bpic.net/free-photo/wide-view-frankfurt-from-skyscraper-sunset-germany_1268-20932.jpg", imageAlt: "Luxury penthouse suite" },
-            { id: "historic-estate", name: "Historic Estate Manor", price: "$12,000,000", variant: "8 BR, 7 BA", imageSrc: "http://img.b2bpic.net/free-photo/national-bank-romania_1268-14718.jpg", imageAlt: "Historic luxury estate" }
+            { id: "modern-villa", name: "Modern Villa Estate", price: "$8,500,000", variant: "5 BR, 6 BA", imageSrc: "http://img.b2bpic.net/free-photo/outdoor-swimming-pool_74190-7301.jpg?_wi=1", imageAlt: "Modern luxury villa" },
+            { id: "penthouse-suite", name: "Downtown Penthouse", price: "$5,200,000", variant: "4 BR, 3.5 BA", imageSrc: "http://img.b2bpic.net/free-photo/wide-view-frankfurt-from-skyscraper-sunset-germany_1268-20932.jpg?_wi=1", imageAlt: "Luxury penthouse suite" },
+            { id: "historic-estate", name: "Historic Estate Manor", price: "$12,000,000", variant: "8 BR, 7 BA", imageSrc: "http://img.b2bpic.net/free-photo/national-bank-romania_1268-14718.jpg?_wi=1", imageAlt: "Historic luxury estate" }
           ]}
         />
       </div>
@@ -116,9 +116,9 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
           features={[
-            { id: "service-buying", title: "Luxury Property Buying", description: "Access to exclusive off-market listings and private sales. Our agents provide white-glove service from property selection through closing.", imageSrc: "http://img.b2bpic.net/free-photo/outdoor-swimming-pool_74190-7301.jpg", imageAlt: "Luxury buying service" },
-            { id: "service-selling", title: "Strategic Property Selling", description: "Maximum exposure through global marketing channels and private networks. We achieve premium prices for our clients' properties.", imageSrc: "http://img.b2bpic.net/free-photo/wide-view-frankfurt-from-skyscraper-sunset-germany_1268-20932.jpg", imageAlt: "Property selling service" },
-            { id: "service-investment", title: "Investment Advisory", description: "Expert guidance on real estate investment opportunities, market trends, and portfolio diversification in luxury markets.", imageSrc: "http://img.b2bpic.net/free-photo/national-bank-romania_1268-14718.jpg", imageAlt: "Investment advisory service" }
+            { id: "service-buying", title: "Luxury Property Buying", description: "Access to exclusive off-market listings and private sales. Our agents provide white-glove service from property selection through closing.", imageSrc: "http://img.b2bpic.net/free-photo/outdoor-swimming-pool_74190-7301.jpg?_wi=2", imageAlt: "Luxury buying service" },
+            { id: "service-selling", title: "Strategic Property Selling", description: "Maximum exposure through global marketing channels and private networks. We achieve premium prices for our clients' properties.", imageSrc: "http://img.b2bpic.net/free-photo/wide-view-frankfurt-from-skyscraper-sunset-germany_1268-20932.jpg?_wi=2", imageAlt: "Property selling service" },
+            { id: "service-investment", title: "Investment Advisory", description: "Expert guidance on real estate investment opportunities, market trends, and portfolio diversification in luxury markets.", imageSrc: "http://img.b2bpic.net/free-photo/national-bank-romania_1268-14718.jpg?_wi=2", imageAlt: "Investment advisory service" }
           ]}
         />
       </div>
